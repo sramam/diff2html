@@ -53,7 +53,7 @@
     "fs": false
   },
   "dependencies": {
-    "diff": "^2.2.2",
+    "diff": "^4.0.4",
     "hogan.js": "^3.0.2"
   },
   "devDependencies": {
